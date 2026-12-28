@@ -20,6 +20,7 @@
 ## Array
 |  |
 | ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shubh058/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0874-walking-robot-simulation](https://github.com/Shubh058/LeetCode/tree/master/0874-walking-robot-simulation) |
 | [0994-rotting-oranges](https://github.com/Shubh058/LeetCode/tree/master/0994-rotting-oranges) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Shubh058/LeetCode/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
@@ -67,6 +68,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shubh058/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0874-walking-robot-simulation](https://github.com/Shubh058/LeetCode/tree/master/0874-walking-robot-simulation) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Shubh058/LeetCode/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/Shubh058/LeetCode/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
@@ -77,6 +79,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shubh058/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/Shubh058/LeetCode/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/Shubh058/LeetCode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 ## Math
@@ -95,4 +98,12 @@
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/Shubh058/LeetCode/tree/master/0061-rotate-list) |
+## Tree
+|  |
+| ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shubh058/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shubh058/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 <!---LeetCode Topics End-->
